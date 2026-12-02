@@ -7,7 +7,26 @@
     "address": "Balambat, Near FC Public School",
     "serviceArea": "Dir, Khyber Pakhtunkhwa",
     "deliveryNote": "Free delivery on your first order. Affordable delivery charges after that.",
-    "announcement": "گھر بیٹھے منگوائیں، دروازے پر پائیں!"
+    "announcement": "گھر بیٹھے منگوائیں، دروازے پر پائیں!",
+    "contacts": [
+      {
+        "id": "orders",
+        "label": "Orders on WhatsApp",
+        "phone": "0319-1309897",
+        "whatsapp": true
+      },
+      {
+        "id": "landline",
+        "label": "Landline",
+        "phone": "0945-823322",
+        "whatsapp": false
+      }
+    ],
+    "socials": {
+      "facebook": "",
+      "instagram": "",
+      "tiktok": ""
+    }
   },
   "categories": [
     {
@@ -1030,5 +1049,51 @@
       "featured": false
     }
   ],
-  "updatedAt": "2026-12-02T00:00:00.000Z"
+  "updatedAt": "2026-12-02T00:00:00.000Z",
+  "promotions": [
+    {
+      "id": "first-order",
+      "tag": "Welcome offer",
+      "title": "Free delivery on your first order",
+      "subtitle": "Groceries, fresh food and medicines, brought to your door anywhere in Dir.",
+      "theme": "teal",
+      "ctaLabel": "Start shopping",
+      "ctaType": "category",
+      "ctaValue": "groceries",
+      "active": true
+    },
+    {
+      "id": "fresh-daily",
+      "tag": "Fresh every morning",
+      "title": "Meat, vegetables and dairy, fresh daily",
+      "subtitle": "Chicken, beef, mutton, eggs, milk and seasonal produce.",
+      "theme": "leaf",
+      "ctaLabel": "Shop fresh",
+      "ctaType": "category",
+      "ctaValue": "fresh",
+      "active": true
+    },
+    {
+      "id": "medicines",
+      "tag": "Pharmacy",
+      "title": "Send your prescription on WhatsApp",
+      "subtitle": "We pick up your medicines and deliver them to your home.",
+      "theme": "ink",
+      "ctaLabel": "Send prescription",
+      "ctaType": "whatsapp",
+      "ctaValue": "",
+      "active": true
+    },
+    {
+      "id": "cakes",
+      "tag": "Bakery",
+      "title": "Custom cakes for every occasion",
+      "subtitle": "Birthdays, weddings and Eid. Order a day ahead.",
+      "theme": "mist",
+      "ctaLabel": "See bakery",
+      "ctaType": "category",
+      "ctaValue": "bakery",
+      "active": true
+    }
+  ]
 }
