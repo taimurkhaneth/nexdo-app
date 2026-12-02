@@ -1,7 +1,7 @@
 import { NextResponse } from "next/server";
 import { revalidatePath } from "next/cache";
 import { isAdmin } from "@/lib/auth";
-import { saveCatalog } from "@/lib/store";
+import { StorageError, saveCatalog } from "@/lib/store";
 import type { Catalog } from "@/lib/types";
 
 function valid(c: Catalog) {
@@ -23,7 +23,13 @@ export async function PUT(req: Request) {
     return NextResponse.json({ error: "Invalid catalog" }, { status: 400 });
   }
   body.settings.whatsapp = body.settings.whatsapp.replace(/\D/g, "");
-  const saved = await saveCatalog(body);
-  revalidatePath("/");
-  return NextResponse.json(saved);
+  try {
+    const saved = await saveCatalog(body);
+    revalidatePath("/");
+    return NextResponse.json(saved);
+  } catch (err) {
+    console.error("Save catalog failed", err);
+    const msg = err instanceof StorageError ? err.message : "Could not save. Please try again.";
+    return NextResponse.json({ error: msg }, { status: 500 });
+  }
 }
