@@ -15,7 +15,7 @@ The admin panel at `/admin` manages categories, products, prices, photos, stock 
 ## Deploy on Vercel
 
 1. Import this repository in Vercel (framework preset: Next.js, no build settings to change).
-2. In the project, go to **Storage → Create → Blob**, create a store with **public** access, and connect it to the project. This adds `BLOB_READ_WRITE_TOKEN` automatically.
+2. In the project, go to **Storage → Create → Blob**, create a store with **public** access, and connect it to the project. This adds `BLOB_STORE_ID` (or `BLOB_READ_WRITE_TOKEN` on older stores) automatically. Redeploy afterwards.
 3. In **Settings → Environment Variables**, add `ADMIN_PASSWORD` with a strong password.
 4. Redeploy. Open `/admin`, sign in, and check the WhatsApp number under **Settings**.
 
