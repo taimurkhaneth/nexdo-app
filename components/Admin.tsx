@@ -9,6 +9,17 @@ type Tab = "products" | "categories" | "settings";
 
 const slug = (s: string) =>
   s.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g, "") || "item";
+// Never crash on a non-JSON reply (e.g. a platform error page).
+async function readJson(res: Response): Promise<any> {
+  const text = await res.text();
+  try {
+    return JSON.parse(text);
+  } catch {
+    if (res.status === 413) return { error: "That photo is too large. Please try a smaller one." };
+    return { error: `Server error (${res.status}). Please try again.` };
+  }
+}
+
 const uid = (s: string) => `${slug(s)}-${Math.random().toString(36).slice(2, 6)}`;
 
 export default function Admin() {
@@ -17,10 +28,11 @@ export default function Admin() {
   const [tab, setTab] = useState<Tab>("products");
   const [toast, setToast] = useState("");
   const [saving, setSaving] = useState(false);
+  const [storage, setStorage] = useState<string | undefined>();
 
-  const flash = (msg: string) => {
+  const flash = (msg: string, long = false) => {
     setToast(msg);
-    setTimeout(() => setToast(""), 2500);
+    setTimeout(() => setToast(""), long ? 7000 : 2500);
   };
 
   const load = useCallback(async () => {
@@ -33,6 +45,7 @@ export default function Admin() {
       .then((r) => r.json())
       .then((d) => {
         setAuthed(d.admin);
+        setStorage(d.storage);
         if (d.admin) load();
       });
   }, [load]);
@@ -52,19 +65,29 @@ export default function Admin() {
         setAuthed(false);
         throw new Error("Signed out. Please sign in again.");
       }
-      if (!res.ok) throw new Error((await res.json()).error || "Save failed");
-      setCatalog(await res.json());
+      const data = await readJson(res);
+      if (!res.ok) throw new Error(data.error || "Save failed");
+      setCatalog(data);
       flash(msg);
     } catch (e) {
       setCatalog(prev);
-      flash(e instanceof Error ? e.message : "Save failed");
+      flash(e instanceof Error ? e.message : "Save failed", true);
     } finally {
       setSaving(false);
     }
   };
 
   if (authed === null) return <div className="login"><Logo light size={40} /></div>;
-  if (!authed) return <Login onDone={() => { setAuthed(true); load(); }} />;
+  if (!authed)
+    return (
+      <Login
+        onDone={() => {
+          setAuthed(true);
+          load();
+          fetch("/api/admin/session").then((r) => r.json()).then((d) => setStorage(d.storage));
+        }}
+      />
+    );
   if (!catalog) return <div className="login"><Logo light size={40} /></div>;
 
   return (
@@ -87,6 +110,12 @@ export default function Admin() {
           </button>
         </span>
       </div>
+      {storage === "missing" && (
+        <div className="warn">
+          <b>Changes can&apos;t be saved yet.</b> Storage is not connected. In Vercel, open this project, go to{" "}
+          <b>Storage</b>, create or connect a <b>Blob</b> store to this project, then <b>redeploy</b>.
+        </div>
+      )}
       <div className="tabs">
         {(["products", "categories", "settings"] as Tab[]).map((t) => (
           <button key={t} className={`tab ${tab === t ? "active" : ""}`} onClick={() => setTab(t)}>
@@ -123,7 +152,7 @@ function Login({ onDone }: { onDone: () => void }) {
           });
           setBusy(false);
           if (res.ok) onDone();
-          else setError((await res.json()).error || "Sign in failed");
+          else setError((await readJson(res)).error || "Sign in failed");
         }}
       >
         <Logo size={36} />
@@ -150,7 +179,7 @@ function Products({
 }: {
   catalog: Catalog;
   save: (c: Catalog, msg?: string) => Promise<void>;
-  flash: (m: string) => void;
+  flash: (m: string, long?: boolean) => void;
 }) {
   const [q, setQ] = useState("");
   const [cat, setCat] = useState("all");
@@ -278,7 +307,7 @@ function ProductModal({
   onClose: () => void;
   onSave: (p: Product) => Promise<void>;
   onDelete?: () => Promise<void>;
-  flash: (m: string) => void;
+  flash: (m: string, long?: boolean) => void;
 }) {
   const [p, setP] = useState<Product>(product);
   const [uploading, setUploading] = useState(false);
@@ -293,11 +322,11 @@ function ProductModal({
       const form = new FormData();
       form.append("file", new File([blob], "photo.jpg", { type: "image/jpeg" }));
       const res = await fetch("/api/admin/upload", { method: "POST", body: form });
-      const data = await res.json();
+      const data = await readJson(res);
       if (!res.ok) throw new Error(data.error || "Upload failed");
       setP((x) => ({ ...x, image: data.url }));
     } catch (e) {
-      flash(e instanceof Error ? e.message : "Upload failed");
+      flash(e instanceof Error ? e.message : "Upload failed", true);
     } finally {
       setUploading(false);
     }
