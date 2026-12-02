@@ -6,13 +6,17 @@ import seed from "./seed.json";
 import type { Catalog } from "./types";
 
 // Storage strategy
-// - On Vercel (BLOB_READ_WRITE_TOKEN set): every save writes a new, uniquely
+// - On Vercel (Blob store connected): every save writes a new, uniquely
 //   named JSON file under catalog/ in Vercel Blob. Reading lists that folder
 //   and loads the newest file, bypassing the CDN cache. Works with both public
 //   and private Blob stores.
 // - Locally (no token): the catalog lives in .data/catalog.json.
 
-const useBlob = () => Boolean(process.env.BLOB_READ_WRITE_TOKEN);
+// Newer Vercel Blob connections add BLOB_STORE_ID and authenticate with the
+// project's OIDC token instead of adding BLOB_READ_WRITE_TOKEN. @vercel/blob
+// handles both, so either variable means storage is connected.
+const useBlob = () =>
+  Boolean(process.env.BLOB_READ_WRITE_TOKEN || process.env.BLOB_STORE_ID);
 const LOCAL_FILE = path.join(process.cwd(), ".data", "catalog.json");
 const PREFIX = "catalog/";
 const KEEP_VERSIONS = 10;
