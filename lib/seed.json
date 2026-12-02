@@ -1,0 +1,1034 @@
+{
+  "settings": {
+    "shopName": "NEXDO",
+    "tagline": "You Click, We Deliver",
+    "whatsapp": "923191309897",
+    "phone": "0945-823322",
+    "address": "Balambat, Near FC Public School",
+    "serviceArea": "Dir, Khyber Pakhtunkhwa",
+    "deliveryNote": "Free delivery on your first order. Affordable delivery charges after that.",
+    "announcement": "گھر بیٹھے منگوائیں، دروازے پر پائیں!"
+  },
+  "categories": [
+    {
+      "id": "groceries",
+      "name": "Groceries",
+      "icon": "🌾",
+      "subtitle": "Pulses, rice, flour, oil & more"
+    },
+    {
+      "id": "fresh",
+      "name": "Fresh",
+      "icon": "🥬",
+      "subtitle": "Fruits, vegetables, meat, dairy"
+    },
+    {
+      "id": "medicines",
+      "name": "Medicines",
+      "icon": "💊",
+      "subtitle": "Pain relief, fever, first aid"
+    },
+    {
+      "id": "home-care",
+      "name": "Home Care",
+      "icon": "🧴",
+      "subtitle": "Laundry, cleaning, tissues"
+    },
+    {
+      "id": "baby",
+      "name": "Baby Products",
+      "icon": "🍼",
+      "subtitle": "Feeding, formula, diapers"
+    },
+    {
+      "id": "personal-care",
+      "name": "Personal Care",
+      "icon": "🧼",
+      "subtitle": "Shampoo, soap, skincare"
+    },
+    {
+      "id": "beverages",
+      "name": "Beverages",
+      "icon": "🥤",
+      "subtitle": "Soft drinks, juices, water"
+    },
+    {
+      "id": "snacks",
+      "name": "Snacks",
+      "icon": "🍪",
+      "subtitle": "Biscuits, chocolates, chips"
+    },
+    {
+      "id": "bakery",
+      "name": "Bakery",
+      "icon": "🥖",
+      "subtitle": "Bread, cakes, fresh baked"
+    }
+  ],
+  "products": [
+    {
+      "id": "daal-chana-1-kg",
+      "name": "Daal Chana",
+      "categoryId": "groceries",
+      "price": 380,
+      "unit": "1 kg",
+      "inStock": true,
+      "featured": true
+    },
+    {
+      "id": "daal-masoor-1-kg",
+      "name": "Daal Masoor",
+      "categoryId": "groceries",
+      "price": 360,
+      "unit": "1 kg",
+      "inStock": true,
+      "featured": true
+    },
+    {
+      "id": "daal-moong-1-kg",
+      "name": "Daal Moong",
+      "categoryId": "groceries",
+      "price": 420,
+      "unit": "1 kg",
+      "inStock": true,
+      "featured": false
+    },
+    {
+      "id": "white-chana-1-kg",
+      "name": "White Chana",
+      "categoryId": "groceries",
+      "price": 340,
+      "unit": "1 kg",
+      "inStock": true,
+      "featured": false
+    },
+    {
+      "id": "basmati-rice-1-kg",
+      "name": "Basmati Rice",
+      "categoryId": "groceries",
+      "price": 420,
+      "unit": "1 kg",
+      "inStock": true,
+      "featured": false
+    },
+    {
+      "id": "sella-rice-1-kg",
+      "name": "Sella Rice",
+      "categoryId": "groceries",
+      "price": 360,
+      "unit": "1 kg",
+      "inStock": true,
+      "featured": false
+    },
+    {
+      "id": "chakki-atta-10-kg",
+      "name": "Chakki Atta",
+      "categoryId": "groceries",
+      "price": 1350,
+      "unit": "10 kg",
+      "inStock": true,
+      "featured": false
+    },
+    {
+      "id": "maida-1-kg",
+      "name": "Maida",
+      "categoryId": "groceries",
+      "price": 140,
+      "unit": "1 kg",
+      "inStock": true,
+      "featured": false
+    },
+    {
+      "id": "cooking-oil-1-l",
+      "name": "Cooking Oil",
+      "categoryId": "groceries",
+      "price": 560,
+      "unit": "1 L",
+      "inStock": true,
+      "featured": false
+    },
+    {
+      "id": "banaspati-ghee-1-kg",
+      "name": "Banaspati Ghee",
+      "categoryId": "groceries",
+      "price": 560,
+      "unit": "1 kg",
+      "inStock": true,
+      "featured": false
+    },
+    {
+      "id": "desi-ghee-1-kg",
+      "name": "Desi Ghee",
+      "categoryId": "groceries",
+      "price": 2400,
+      "unit": "1 kg",
+      "inStock": true,
+      "featured": false
+    },
+    {
+      "id": "sugar-1-kg",
+      "name": "Sugar",
+      "categoryId": "groceries",
+      "price": 165,
+      "unit": "1 kg",
+      "inStock": true,
+      "featured": false
+    },
+    {
+      "id": "salt-800-g",
+      "name": "Salt",
+      "categoryId": "groceries",
+      "price": 60,
+      "unit": "800 g",
+      "inStock": true,
+      "featured": false
+    },
+    {
+      "id": "spaghetti-500-g",
+      "name": "Spaghetti",
+      "categoryId": "groceries",
+      "price": 250,
+      "unit": "500 g",
+      "inStock": true,
+      "featured": false
+    },
+    {
+      "id": "macaroni-500-g",
+      "name": "Macaroni",
+      "categoryId": "groceries",
+      "price": 220,
+      "unit": "500 g",
+      "inStock": true,
+      "featured": false
+    },
+    {
+      "id": "instant-noodles-pack-of-5",
+      "name": "Instant Noodles",
+      "categoryId": "groceries",
+      "price": 300,
+      "unit": "pack of 5",
+      "inStock": true,
+      "featured": false
+    },
+    {
+      "id": "tomato-ketchup-800-g",
+      "name": "Tomato Ketchup",
+      "categoryId": "groceries",
+      "price": 420,
+      "unit": "800 g",
+      "inStock": true,
+      "featured": false
+    },
+    {
+      "id": "chilli-sauce-300-g",
+      "name": "Chilli Sauce",
+      "categoryId": "groceries",
+      "price": 220,
+      "unit": "300 g",
+      "inStock": true,
+      "featured": false
+    },
+    {
+      "id": "almonds-250-g",
+      "name": "Almonds",
+      "categoryId": "groceries",
+      "price": 900,
+      "unit": "250 g",
+      "inStock": true,
+      "featured": false
+    },
+    {
+      "id": "dates-khajoor-500-g",
+      "name": "Dates (Khajoor)",
+      "categoryId": "groceries",
+      "price": 500,
+      "unit": "500 g",
+      "inStock": true,
+      "featured": false
+    },
+    {
+      "id": "kheer-mix-pack",
+      "name": "Kheer Mix",
+      "categoryId": "groceries",
+      "price": 180,
+      "unit": "pack",
+      "inStock": true,
+      "featured": false
+    },
+    {
+      "id": "custard-powder-300-g",
+      "name": "Custard Powder",
+      "categoryId": "groceries",
+      "price": 260,
+      "unit": "300 g",
+      "inStock": true,
+      "featured": false
+    },
+    {
+      "id": "baked-beans-can-400-g",
+      "name": "Baked Beans (Can)",
+      "categoryId": "groceries",
+      "price": 320,
+      "unit": "400 g",
+      "inStock": true,
+      "featured": false
+    },
+    {
+      "id": "black-tea-950-g",
+      "name": "Black Tea",
+      "categoryId": "groceries",
+      "price": 1650,
+      "unit": "950 g",
+      "inStock": true,
+      "featured": false
+    },
+    {
+      "id": "green-tea-30-bags",
+      "name": "Green Tea",
+      "categoryId": "groceries",
+      "price": 320,
+      "unit": "30 bags",
+      "inStock": true,
+      "featured": false
+    },
+    {
+      "id": "instant-coffee-50-g",
+      "name": "Instant Coffee",
+      "categoryId": "groceries",
+      "price": 650,
+      "unit": "50 g",
+      "inStock": true,
+      "featured": false
+    },
+    {
+      "id": "frozen-chicken-nuggets-1-kg",
+      "name": "Frozen Chicken Nuggets",
+      "categoryId": "groceries",
+      "price": 1350,
+      "unit": "1 kg",
+      "inStock": true,
+      "featured": false
+    },
+    {
+      "id": "frozen-parathas-pack-of-5",
+      "name": "Frozen Parathas",
+      "categoryId": "groceries",
+      "price": 380,
+      "unit": "pack of 5",
+      "inStock": true,
+      "featured": false
+    },
+    {
+      "id": "mixed-fruit-jam-440-g",
+      "name": "Mixed Fruit Jam",
+      "categoryId": "groceries",
+      "price": 420,
+      "unit": "440 g",
+      "inStock": true,
+      "featured": false
+    },
+    {
+      "id": "potatoes-1-kg",
+      "name": "Potatoes",
+      "categoryId": "fresh",
+      "price": 120,
+      "unit": "1 kg",
+      "inStock": true,
+      "featured": true
+    },
+    {
+      "id": "onions-1-kg",
+      "name": "Onions",
+      "categoryId": "fresh",
+      "price": 150,
+      "unit": "1 kg",
+      "inStock": true,
+      "featured": true
+    },
+    {
+      "id": "tomatoes-1-kg",
+      "name": "Tomatoes",
+      "categoryId": "fresh",
+      "price": 160,
+      "unit": "1 kg",
+      "inStock": true,
+      "featured": false
+    },
+    {
+      "id": "seasonal-fruit-1-kg",
+      "name": "Seasonal Fruit",
+      "categoryId": "fresh",
+      "price": 250,
+      "unit": "1 kg",
+      "inStock": true,
+      "featured": false
+    },
+    {
+      "id": "bananas-per-dozen",
+      "name": "Bananas",
+      "categoryId": "fresh",
+      "price": 200,
+      "unit": "per dozen",
+      "inStock": true,
+      "featured": false
+    },
+    {
+      "id": "chicken-1-kg",
+      "name": "Chicken",
+      "categoryId": "fresh",
+      "price": 650,
+      "unit": "1 kg",
+      "inStock": true,
+      "featured": false
+    },
+    {
+      "id": "beef-1-kg",
+      "name": "Beef",
+      "categoryId": "fresh",
+      "price": 1300,
+      "unit": "1 kg",
+      "inStock": true,
+      "featured": false
+    },
+    {
+      "id": "mutton-1-kg",
+      "name": "Mutton",
+      "categoryId": "fresh",
+      "price": 2400,
+      "unit": "1 kg",
+      "inStock": true,
+      "featured": false
+    },
+    {
+      "id": "fish-river-1-kg",
+      "name": "Fish (River)",
+      "categoryId": "fresh",
+      "price": 900,
+      "unit": "1 kg",
+      "inStock": true,
+      "featured": false
+    },
+    {
+      "id": "farm-eggs-per-dozen",
+      "name": "Farm Eggs",
+      "categoryId": "fresh",
+      "price": 380,
+      "unit": "per dozen",
+      "inStock": true,
+      "featured": false
+    },
+    {
+      "id": "desi-eggs-per-dozen",
+      "name": "Desi Eggs",
+      "categoryId": "fresh",
+      "price": 600,
+      "unit": "per dozen",
+      "inStock": true,
+      "featured": false
+    },
+    {
+      "id": "fresh-milk-1-l",
+      "name": "Fresh Milk",
+      "categoryId": "fresh",
+      "price": 220,
+      "unit": "1 L",
+      "inStock": true,
+      "featured": false
+    },
+    {
+      "id": "yogurt-dahi-1-kg",
+      "name": "Yogurt (Dahi)",
+      "categoryId": "fresh",
+      "price": 240,
+      "unit": "1 kg",
+      "inStock": true,
+      "featured": false
+    },
+    {
+      "id": "butter-200-g",
+      "name": "Butter",
+      "categoryId": "fresh",
+      "price": 450,
+      "unit": "200 g",
+      "inStock": true,
+      "featured": false
+    },
+    {
+      "id": "cheese-slices-10-slices",
+      "name": "Cheese Slices",
+      "categoryId": "fresh",
+      "price": 520,
+      "unit": "10 slices",
+      "inStock": true,
+      "featured": false
+    },
+    {
+      "id": "cream-200-ml",
+      "name": "Cream",
+      "categoryId": "fresh",
+      "price": 260,
+      "unit": "200 ml",
+      "inStock": true,
+      "featured": false
+    },
+    {
+      "id": "paracetamol-tablets-strip-of-10",
+      "name": "Paracetamol Tablets",
+      "categoryId": "medicines",
+      "price": 40,
+      "unit": "strip of 10",
+      "inStock": true,
+      "featured": true
+    },
+    {
+      "id": "fever-cold-syrup-bottle",
+      "name": "Fever & Cold Syrup",
+      "categoryId": "medicines",
+      "price": 180,
+      "unit": "bottle",
+      "inStock": true,
+      "featured": true
+    },
+    {
+      "id": "multivitamin-tablets-bottle",
+      "name": "Multivitamin Tablets",
+      "categoryId": "medicines",
+      "price": 650,
+      "unit": "bottle",
+      "inStock": true,
+      "featured": false
+    },
+    {
+      "id": "ors-sachets-pack-of-5",
+      "name": "ORS Sachets",
+      "categoryId": "medicines",
+      "price": 100,
+      "unit": "pack of 5",
+      "inStock": true,
+      "featured": false
+    },
+    {
+      "id": "antacid-tablets-strip",
+      "name": "Antacid Tablets",
+      "categoryId": "medicines",
+      "price": 120,
+      "unit": "strip",
+      "inStock": true,
+      "featured": false
+    },
+    {
+      "id": "antiseptic-cream-tube",
+      "name": "Antiseptic Cream",
+      "categoryId": "medicines",
+      "price": 180,
+      "unit": "tube",
+      "inStock": true,
+      "featured": false
+    },
+    {
+      "id": "bandages-plasters-pack",
+      "name": "Bandages & Plasters",
+      "categoryId": "medicines",
+      "price": 150,
+      "unit": "pack",
+      "inStock": true,
+      "featured": false
+    },
+    {
+      "id": "first-aid-kit-kit",
+      "name": "First Aid Kit",
+      "categoryId": "medicines",
+      "price": 1200,
+      "unit": "kit",
+      "inStock": true,
+      "featured": false
+    },
+    {
+      "id": "prescription-medicine-on-request-as-prescribed",
+      "name": "Prescription Medicine (on request)",
+      "categoryId": "medicines",
+      "price": 0,
+      "unit": "as prescribed",
+      "inStock": true,
+      "featured": false
+    },
+    {
+      "id": "washing-powder-1-kg",
+      "name": "Washing Powder",
+      "categoryId": "home-care",
+      "price": 480,
+      "unit": "1 kg",
+      "inStock": true,
+      "featured": true
+    },
+    {
+      "id": "laundry-soap-bar",
+      "name": "Laundry Soap",
+      "categoryId": "home-care",
+      "price": 90,
+      "unit": "bar",
+      "inStock": true,
+      "featured": true
+    },
+    {
+      "id": "dishwash-bar-bar",
+      "name": "Dishwash Bar",
+      "categoryId": "home-care",
+      "price": 120,
+      "unit": "bar",
+      "inStock": true,
+      "featured": false
+    },
+    {
+      "id": "floor-cleaner-1-l",
+      "name": "Floor Cleaner",
+      "categoryId": "home-care",
+      "price": 450,
+      "unit": "1 L",
+      "inStock": true,
+      "featured": false
+    },
+    {
+      "id": "toilet-cleaner-500-ml",
+      "name": "Toilet Cleaner",
+      "categoryId": "home-care",
+      "price": 380,
+      "unit": "500 ml",
+      "inStock": true,
+      "featured": false
+    },
+    {
+      "id": "tissue-box-box",
+      "name": "Tissue Box",
+      "categoryId": "home-care",
+      "price": 200,
+      "unit": "box",
+      "inStock": true,
+      "featured": false
+    },
+    {
+      "id": "kitchen-roll-2-rolls",
+      "name": "Kitchen Roll",
+      "categoryId": "home-care",
+      "price": 360,
+      "unit": "2 rolls",
+      "inStock": true,
+      "featured": false
+    },
+    {
+      "id": "disposable-plates-pack-of-25",
+      "name": "Disposable Plates",
+      "categoryId": "home-care",
+      "price": 250,
+      "unit": "pack of 25",
+      "inStock": true,
+      "featured": false
+    },
+    {
+      "id": "garbage-bags-roll",
+      "name": "Garbage Bags",
+      "categoryId": "home-care",
+      "price": 200,
+      "unit": "roll",
+      "inStock": true,
+      "featured": false
+    },
+    {
+      "id": "floor-wiper-piece",
+      "name": "Floor Wiper",
+      "categoryId": "home-care",
+      "price": 500,
+      "unit": "piece",
+      "inStock": true,
+      "featured": false
+    },
+    {
+      "id": "shoe-brush-piece",
+      "name": "Shoe Brush",
+      "categoryId": "home-care",
+      "price": 150,
+      "unit": "piece",
+      "inStock": true,
+      "featured": false
+    },
+    {
+      "id": "cat-dog-food-1-kg",
+      "name": "Cat & Dog Food",
+      "categoryId": "home-care",
+      "price": 900,
+      "unit": "1 kg",
+      "inStock": true,
+      "featured": false
+    },
+    {
+      "id": "feeding-bottle-piece",
+      "name": "Feeding Bottle",
+      "categoryId": "baby",
+      "price": 450,
+      "unit": "piece",
+      "inStock": true,
+      "featured": true
+    },
+    {
+      "id": "infant-formula-400-g",
+      "name": "Infant Formula",
+      "categoryId": "baby",
+      "price": 2200,
+      "unit": "400 g",
+      "inStock": true,
+      "featured": true
+    },
+    {
+      "id": "baby-cereal-175-g",
+      "name": "Baby Cereal",
+      "categoryId": "baby",
+      "price": 650,
+      "unit": "175 g",
+      "inStock": true,
+      "featured": false
+    },
+    {
+      "id": "diapers-medium-pack",
+      "name": "Diapers (Medium)",
+      "categoryId": "baby",
+      "price": 1800,
+      "unit": "pack",
+      "inStock": true,
+      "featured": false
+    },
+    {
+      "id": "diaper-pants-large-pack",
+      "name": "Diaper Pants (Large)",
+      "categoryId": "baby",
+      "price": 2100,
+      "unit": "pack",
+      "inStock": true,
+      "featured": false
+    },
+    {
+      "id": "baby-wipes-pack-of-80",
+      "name": "Baby Wipes",
+      "categoryId": "baby",
+      "price": 400,
+      "unit": "pack of 80",
+      "inStock": true,
+      "featured": false
+    },
+    {
+      "id": "baby-lotion-200-ml",
+      "name": "Baby Lotion",
+      "categoryId": "baby",
+      "price": 550,
+      "unit": "200 ml",
+      "inStock": true,
+      "featured": false
+    },
+    {
+      "id": "shampoo-360-ml",
+      "name": "Shampoo",
+      "categoryId": "personal-care",
+      "price": 750,
+      "unit": "360 ml",
+      "inStock": true,
+      "featured": true
+    },
+    {
+      "id": "conditioner-180-ml",
+      "name": "Conditioner",
+      "categoryId": "personal-care",
+      "price": 550,
+      "unit": "180 ml",
+      "inStock": true,
+      "featured": true
+    },
+    {
+      "id": "bath-soap-bar",
+      "name": "Bath Soap",
+      "categoryId": "personal-care",
+      "price": 150,
+      "unit": "bar",
+      "inStock": true,
+      "featured": false
+    },
+    {
+      "id": "body-wash-250-ml",
+      "name": "Body Wash",
+      "categoryId": "personal-care",
+      "price": 650,
+      "unit": "250 ml",
+      "inStock": true,
+      "featured": false
+    },
+    {
+      "id": "face-wash-100-ml",
+      "name": "Face Wash",
+      "categoryId": "personal-care",
+      "price": 450,
+      "unit": "100 ml",
+      "inStock": true,
+      "featured": false
+    },
+    {
+      "id": "toothpaste-150-g",
+      "name": "Toothpaste",
+      "categoryId": "personal-care",
+      "price": 320,
+      "unit": "150 g",
+      "inStock": true,
+      "featured": false
+    },
+    {
+      "id": "toothbrush-piece",
+      "name": "Toothbrush",
+      "categoryId": "personal-care",
+      "price": 120,
+      "unit": "piece",
+      "inStock": true,
+      "featured": false
+    },
+    {
+      "id": "deodorant-150-ml",
+      "name": "Deodorant",
+      "categoryId": "personal-care",
+      "price": 650,
+      "unit": "150 ml",
+      "inStock": true,
+      "featured": false
+    },
+    {
+      "id": "hair-oil-200-ml",
+      "name": "Hair Oil",
+      "categoryId": "personal-care",
+      "price": 380,
+      "unit": "200 ml",
+      "inStock": true,
+      "featured": false
+    },
+    {
+      "id": "sanitary-pads-pack",
+      "name": "Sanitary Pads",
+      "categoryId": "personal-care",
+      "price": 380,
+      "unit": "pack",
+      "inStock": true,
+      "featured": false
+    },
+    {
+      "id": "cola-1-5-l",
+      "name": "Cola",
+      "categoryId": "beverages",
+      "price": 200,
+      "unit": "1.5 L",
+      "inStock": true,
+      "featured": true
+    },
+    {
+      "id": "lemon-lime-soda-1-5-l",
+      "name": "Lemon-Lime Soda",
+      "categoryId": "beverages",
+      "price": 200,
+      "unit": "1.5 L",
+      "inStock": true,
+      "featured": true
+    },
+    {
+      "id": "orange-soda-1-5-l",
+      "name": "Orange Soda",
+      "categoryId": "beverages",
+      "price": 200,
+      "unit": "1.5 L",
+      "inStock": true,
+      "featured": false
+    },
+    {
+      "id": "mango-juice-1-l",
+      "name": "Mango Juice",
+      "categoryId": "beverages",
+      "price": 300,
+      "unit": "1 L",
+      "inStock": true,
+      "featured": false
+    },
+    {
+      "id": "energy-drink-can",
+      "name": "Energy Drink",
+      "categoryId": "beverages",
+      "price": 250,
+      "unit": "can",
+      "inStock": true,
+      "featured": false
+    },
+    {
+      "id": "rooh-afza-800-ml",
+      "name": "Rooh Afza",
+      "categoryId": "beverages",
+      "price": 480,
+      "unit": "800 ml",
+      "inStock": true,
+      "featured": false
+    },
+    {
+      "id": "tang-orange-500-g",
+      "name": "Tang Orange",
+      "categoryId": "beverages",
+      "price": 650,
+      "unit": "500 g",
+      "inStock": true,
+      "featured": false
+    },
+    {
+      "id": "mineral-water-1-5-l",
+      "name": "Mineral Water",
+      "categoryId": "beverages",
+      "price": 100,
+      "unit": "1.5 L",
+      "inStock": true,
+      "featured": false
+    },
+    {
+      "id": "mineral-water-19-l-bottle",
+      "name": "Mineral Water",
+      "categoryId": "beverages",
+      "price": 350,
+      "unit": "19 L bottle",
+      "inStock": true,
+      "featured": false
+    },
+    {
+      "id": "biscuits-family-pack-pack",
+      "name": "Biscuits Family Pack",
+      "categoryId": "snacks",
+      "price": 180,
+      "unit": "pack",
+      "inStock": true,
+      "featured": true
+    },
+    {
+      "id": "chocolate-wafers-pack",
+      "name": "Chocolate Wafers",
+      "categoryId": "snacks",
+      "price": 150,
+      "unit": "pack",
+      "inStock": true,
+      "featured": true
+    },
+    {
+      "id": "rusk-pack",
+      "name": "Rusk",
+      "categoryId": "snacks",
+      "price": 200,
+      "unit": "pack",
+      "inStock": true,
+      "featured": false
+    },
+    {
+      "id": "sponge-cake-piece",
+      "name": "Sponge Cake",
+      "categoryId": "snacks",
+      "price": 250,
+      "unit": "piece",
+      "inStock": true,
+      "featured": false
+    },
+    {
+      "id": "chocolate-bar-piece",
+      "name": "Chocolate Bar",
+      "categoryId": "snacks",
+      "price": 150,
+      "unit": "piece",
+      "inStock": true,
+      "featured": false
+    },
+    {
+      "id": "candy-pack",
+      "name": "Candy",
+      "categoryId": "snacks",
+      "price": 100,
+      "unit": "pack",
+      "inStock": true,
+      "featured": false
+    },
+    {
+      "id": "potato-chips-large-pack",
+      "name": "Potato Chips",
+      "categoryId": "snacks",
+      "price": 150,
+      "unit": "large pack",
+      "inStock": true,
+      "featured": false
+    },
+    {
+      "id": "nimko-mix-250-g",
+      "name": "Nimko Mix",
+      "categoryId": "snacks",
+      "price": 250,
+      "unit": "250 g",
+      "inStock": true,
+      "featured": false
+    },
+    {
+      "id": "bread-large-loaf",
+      "name": "Bread (Large)",
+      "categoryId": "bakery",
+      "price": 200,
+      "unit": "loaf",
+      "inStock": true,
+      "featured": true
+    },
+    {
+      "id": "bun-pack-pack-of-6",
+      "name": "Bun Pack",
+      "categoryId": "bakery",
+      "price": 150,
+      "unit": "pack of 6",
+      "inStock": true,
+      "featured": true
+    },
+    {
+      "id": "pastries-box-of-4",
+      "name": "Pastries",
+      "categoryId": "bakery",
+      "price": 500,
+      "unit": "box of 4",
+      "inStock": true,
+      "featured": false
+    },
+    {
+      "id": "cupcakes-box-of-6",
+      "name": "Cupcakes",
+      "categoryId": "bakery",
+      "price": 450,
+      "unit": "box of 6",
+      "inStock": true,
+      "featured": false
+    },
+    {
+      "id": "cookies-box",
+      "name": "Cookies",
+      "categoryId": "bakery",
+      "price": 400,
+      "unit": "box",
+      "inStock": true,
+      "featured": false
+    },
+    {
+      "id": "fresh-baked-cake-1-lb",
+      "name": "Fresh Baked Cake",
+      "categoryId": "bakery",
+      "price": 800,
+      "unit": "1 lb",
+      "inStock": true,
+      "featured": false
+    },
+    {
+      "id": "customized-cake-on-request-order",
+      "name": "Customized Cake (on request)",
+      "categoryId": "bakery",
+      "price": 0,
+      "unit": "order",
+      "inStock": true,
+      "featured": false
+    }
+  ],
+  "updatedAt": "2026-12-02T00:00:00.000Z"
+}
