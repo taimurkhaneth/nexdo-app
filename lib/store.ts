@@ -85,7 +85,24 @@ async function readBlobText(url: string): Promise<string> {
   throw lastErr;
 }
 
+// Catalogs saved before promotions and contacts existed get the starter ones.
+function withDefaults(c: Catalog): Catalog {
+  return {
+    ...c,
+    promotions: c.promotions ?? seedCatalog.promotions ?? [],
+    settings: {
+      ...c.settings,
+      contacts: c.settings.contacts ?? seedCatalog.settings.contacts ?? [],
+      socials: c.settings.socials ?? seedCatalog.settings.socials ?? {},
+    },
+  };
+}
+
 export async function getCatalog(): Promise<Catalog> {
+  return withDefaults(await loadCatalog());
+}
+
+async function loadCatalog(): Promise<Catalog> {
   try {
     if (useBlob()) {
       const blobs = await newestBlobs();

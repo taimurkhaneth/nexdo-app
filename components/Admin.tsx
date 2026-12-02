@@ -4,8 +4,9 @@ import { useCallback, useEffect, useState } from "react";
 import type { Catalog, Category, Product, Settings } from "@/lib/types";
 import { formatPrice } from "@/lib/format";
 import { Logo } from "./Logo";
+import { Contacts, Promotions } from "./AdminPromotions";
 
-type Tab = "products" | "categories" | "settings";
+type Tab = "products" | "categories" | "promotions" | "contacts" | "settings";
 
 const slug = (s: string) =>
   s.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g, "") || "item";
@@ -117,7 +118,7 @@ export default function Admin() {
         </div>
       )}
       <div className="tabs">
-        {(["products", "categories", "settings"] as Tab[]).map((t) => (
+        {(["products", "categories", "promotions", "contacts", "settings"] as Tab[]).map((t) => (
           <button key={t} className={`tab ${tab === t ? "active" : ""}`} onClick={() => setTab(t)}>
             {t[0].toUpperCase() + t.slice(1)}
           </button>
@@ -126,6 +127,8 @@ export default function Admin() {
       <div className="panel">
         {tab === "products" && <Products catalog={catalog} save={save} flash={flash} />}
         {tab === "categories" && <Categories catalog={catalog} save={save} />}
+        {tab === "promotions" && <Promotions catalog={catalog} save={save} flash={flash} />}
+        {tab === "contacts" && <Contacts catalog={catalog} save={save} />}
         {tab === "settings" && <SettingsForm catalog={catalog} save={save} />}
       </div>
       {toast && <div className="toast">{toast}</div>}

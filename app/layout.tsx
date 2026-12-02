@@ -1,9 +1,11 @@
 import type { Metadata, Viewport } from "next";
-import { Poppins, Oswald, Noto_Nastaliq_Urdu } from "next/font/google";
+import { Bricolage_Grotesque, Hanken_Grotesk, Noto_Nastaliq_Urdu } from "next/font/google";
 import "./globals.css";
 
-const poppins = Poppins({ subsets: ["latin"], weight: ["400", "500", "600", "700", "800"], variable: "--font-sans" });
-const oswald = Oswald({ subsets: ["latin"], weight: ["500", "600"], variable: "--font-display" });
+// Display: Bricolage Grotesque (characterful, condensed at heavy weights, echoes the bold NEXDO wordmark).
+// Text: Hanken Grotesk (clear at small sizes on low-end phones).
+const display = Bricolage_Grotesque({ subsets: ["latin"], weight: ["500", "700", "800"], variable: "--font-display" });
+const sans = Hanken_Grotesk({ subsets: ["latin"], weight: ["400", "500", "600", "700"], variable: "--font-sans" });
 const urdu = Noto_Nastaliq_Urdu({ subsets: ["arabic"], weight: ["500", "700"], variable: "--font-urdu" });
 
 export const metadata: Metadata = {
@@ -19,7 +21,7 @@ export const viewport: Viewport = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={`${poppins.variable} ${oswald.variable} ${urdu.variable}`}>
+    <html lang="en" className={`${display.variable} ${sans.variable} ${urdu.variable}`}>
       <body>{children}</body>
     </html>
   );

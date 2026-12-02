@@ -4,7 +4,7 @@
 
 Customers browse products by category, add them to a cart, and tap **Send order on WhatsApp**. WhatsApp opens with a ready-made message (name, phone, address, items, total) addressed to the shop's number. There is no order database: orders live in WhatsApp.
 
-The admin panel at `/admin` manages categories, products, prices, photos, stock and the WhatsApp number.
+The admin panel at `/admin` manages categories, products, prices, photos, stock, the promotional banners on the home page, the help contact numbers, social links and the WhatsApp number.
 
 ## Stack
 
@@ -44,7 +44,7 @@ Sampled from the NEXDO pamphlets. Tokens live at the top of `app/globals.css`.
 | `--leaf` | `#77BC48` | Tagline chevrons, "in stock" |
 | `--whatsapp` | `#25D366` | WhatsApp checkout button only |
 
-Fonts: Poppins (UI), Oswald (tagline), Noto Nastaliq Urdu (Urdu banner).
+Fonts: Bricolage Grotesque (headings, prices), Hanken Grotesk (text), Noto Nastaliq Urdu (Urdu banner). Text and buttons use the deeper teals so they meet WCAG AA contrast; the bright brand teal is kept for large brand surfaces.
 
 ## How data is stored
 
