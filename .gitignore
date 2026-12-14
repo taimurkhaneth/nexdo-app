@@ -1,10 +1,4 @@
 node_modules
-.next
-out
-.data
-public/uploads
-.env*
-!.env.example
+dist
 .vercel
-*.tsbuildinfo
-next-env.d.ts
+.env*
