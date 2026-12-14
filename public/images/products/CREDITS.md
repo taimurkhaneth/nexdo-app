@@ -1,6 +1,6 @@
 # Product photo credits
 
-Photos below come from Open Food Facts / Open Beauty Facts / Open Products Facts (CC BY-SA 3.0), resized to 480x480.
+New photos (480x480 JPEG) come from Open Food Facts / Open Beauty Facts / Open Products Facts (CC BY-SA) and from the Naheed Supermarket (naheed.pk) online catalogue.
 
 | File | Source | Product |
 |---|---|---|
@@ -70,9 +70,59 @@ Photos below come from Open Food Facts / Open Beauty Facts / Open Products Facts
 | instant-coffee.jpg | https://images.openfoodfacts.org/images/products/611/101/890/3185/front_ar.19.400.jpg | open 6111018903185 Nescafé Nescafe classic |
 | frozen-nuggets.jpg | https://images.openfoodfacts.org/images/products/085/651/500/5319/front_en.3.400.jpg | open 0856515005319 k&n's k&n's nuggets |
 | sugar.jpg | https://images.openfoodfacts.org/images/products/004/920/004/5503/front_en.22.400.jpg | open 0049200045503 Domino Premium Pure Cane Granulated Sugar |
-| cotton-gauze.jpg | https://images.openproductsfacts.org/images/products/729/010/344/9957/front_en.12.400.jpg | open 7290103449957 Life גאזה סטרילית 5x5 ס''מ - 10 גזאות סטר |
 | frozen-parathas.jpg | https://images.openfoodfacts.org/images/products/502/058/001/2472/front_en.12.400.jpg | open 5020580012472 Humza Premium Food Products Original Para |
 | canned-beans.jpg | https://images.openfoodfacts.org/images/products/500/023/290/2450/front_en.29.400.jpg | open 5000232902450 Branston Baked Beans in a Rich, Thick, To |
 | jam.jpg | https://images.openfoodfacts.org/images/products/896/100/503/0039/front_fr.3.400.jpg | open 8961005030039  Mitchells Jam Mango |
 | raisins.jpg | https://images.openfoodfacts.org/images/products/325/622/380/0317/front_fr.44.400.jpg | open 3256223800317 U Raisin sec Golden - Sachet 500g |
 | honey.jpg | https://images.openfoodfacts.org/images/products/501/127/304/0698/front_en.43.400.jpg | open 5011273040698 Rowse honey |
+| lollipops.jpg | https://images.openfoodfacts.org/images/products/841/003/113/2519/front_en.28.400.jpg | open 8410031132519 Chupa Chups 17001375 Chupa ChupsThe best  |
+| yogurt-dahi.jpg | https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/1/0/1013792-junerpl-1.jpg | Naheed Nestle Karachi Special Yogurt, Unsweetened, 400g |
+| custard-dessert-mix.jpg | https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/1/0/1018609-1.jpg | Naheed National Vanilla Custard, 275g |
+| infant-formula-milk.jpg | https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/1/3/1360220-1.jpg | Naheed Nestle Nan-2 Supremepro Optipro Follow-Up Formula, From 6-12 Months, 850g Tin |
+| baby-cereal.jpg | https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/1/0/1033755-junerpl-1.jpg | Naheed Nestle Cerelac Wheat, 350g |
+| feeding-bottle.jpg | https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/1/1/1177738-1.webp | Naheed Camera New-Safe Decorated Feeding Bottle, BPA Free, Anti-Colic Air Valve Teat & Flow Diversion Disc, 250 ml, 11859 |
+| bottle-nipples.jpg | https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/1/3/1372036-1.jpg | Naheed Shield Baby Classic Standard Slow Flow Nipple, For 0+ Months, 2-Pack |
+| teether.jpg | https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/1/3/1377375-1.webp | Naheed Mum love Baby Watery Teether, For 6+ Months, BPA Free, Red, A1090 |
+| multivitamins.jpg | https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/1/3/1372909-1.webp | Naheed Sois Life Sciences Yummy Gummy Multivitamin Women Gummies, 30-Pack |
+| vitamin-c.jpg | https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/1/3/1372451-1.jpg | Naheed Nutraxin Vitamin C 500mg Chewable Tablet, 30-Pack |
+| soft-drink-cans.jpg | https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/5/4/5449000008046_h1n1jpg42jpg42.jpg | Naheed Coca Cola Can (Local) 250ml |
+| mango-juice.jpg | https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/1/3/1346485-1.jpg | Naheed Aylo Mango Nectar, 1000ml Bottle |
+| apple-juice.jpg | https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/1/3/1346486-1.jpg | Naheed Aylo Apple Nectar, 1000ml Bottle |
+| juice-packs-small.jpg | https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/1/0/1027364-1.jpg | Naheed Al Marai Juice Mango Mixed Fruit, 140ml |
+| energy-drink.jpg | https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/1/1/1106782-1.jpg | Naheed Monster Green Energy Drink, 500ml |
+| rooh-afza.jpg | https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/1/0/1025967-1_1.jpg | Naheed Rooh Afza, 1500ml |
+| tang.jpg | https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/t/a/tang_tab_orange_750_3d_copyjpg05.jpg | Naheed Tang Orange Tub, 750g |
+| sharbat-mix.jpg | https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/a/b/ab1025904-1.jpg | Naheed Qarshi Jam-E-Shirin 800ml |
+| mineral-water-1-5-l.jpg | https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/1/0/1053521-junerpl-1.jpg | Naheed Nestle Pure Life Drinking Water 1.5 Litres |
+| water-pack-6-1-5-l.jpg | https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/a/b/ab1057362-1.jpg | Naheed Aquafina Water 1.5 Liter |
+| biscuits.jpg | https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/1/3/1367610-1.jpg | Naheed Peek Freans Sooper The Original Biscuits, 156g |
+| cream-biscuits.jpg | https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/1/3/1371909-1.jpg | Naheed Bismark Cereo Chocolate Sandwich Biscuit, 117g |
+| wafers.jpg | https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/1/3/1366127-1.jpg | Naheed Cadbury Dairy Milk Wafer Bar, 16g |
+| cake-pack.jpg | https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/1/1/1187992-1_1.jpg | Naheed Peek Freans Cake Up Milky Chocolate Twin Pack ,36g, 1-Pack |
+| rusk.jpg | https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/1/0/1094689-1.jpg | Naheed Bake Parlour Rusk, 120g |
+| chocolate-bar.jpg | https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/1/1/1164703-1.jpg | Naheed Cadbury Dairy Milk Toffee Cream Chocolate, 105g |
+| candy-toffees.jpg | https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/1/0/1030644-1.webp | Naheed Mitchell's Butters Scotch Candy Jar, 225g |
+| potato-chips.jpg | https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/1/3/1336314-1.jpg | Naheed Lay's Maxx Signature Cheese Chips, 36g |
+| nimko.jpg | https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/1/2/1294912-1.jpg | Naheed Nimcolia Daal Moth Nimko, 100g |
+| popcorn.jpg | https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/1/1/1196212-1.jpg | Naheed Korneez Pop Corn Plain Salted, 78g |
+| salted-peanuts.jpg | https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/1/1/1181657-1.jpg | Naheed United King Namkino Salty Peanuts, 100g |
+| bread-large.jpg | https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/1/2/1280253-1.jpg | Naheed Dawn Bread Golden Bran, 4-Pack |
+| burger-buns.jpg | https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/1/1/1152678-1.jpg | Naheed Dawn Twin Burger Buns, 2-Pack |
+| bread-rolls.jpg | https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/1/2/1273517-1.jpg | Naheed Fresh Basket Dinner Roll, 4-Pack |
+| pastries.jpg | https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/1/2/1298715-1.jpg | Naheed Fresh St! Danish Pastry with Custard Filling Strawberry/Cinnamon Apple, 1-Piece |
+| fresh-cake-1-lb.jpg | https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/1/2/1298826-1.jpg | Naheed Fresh St! Chocolate Malt Cake, 1 Pound |
+| muffins.jpg | https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/1/2/1298702-1.jpg | Naheed Fresh St! Double Chocolate Muffin, 1-Piece |
+| patties.jpg | https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/1/2/1298766-1.jpg | Naheed Fresh St! Chicken Patties, 1-Pack |
+| croissant.jpg | https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/1/2/1298709-1_1.jpg | Naheed Fresh St! Premium Butter Croissant, 1-Piece |
+| customized-cake.jpg | https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/1/2/1298705-1.jpg | Naheed Fresh St! Lotus Cream Cake, 1 Pound |
+| butter.jpg | https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/1/0/1016930-1.jpg | Naheed Nurpur Butter 200g |
+| cheese.jpg | https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/1/1/1135884-1.webp | Naheed Kraft Original Cheese Slices, 200g, 10-Pack |
+| cream.jpg | https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/1/0/1087999-1.jpg | Naheed Al Marai Cooking Cream, 250ml |
+| calcium-tablets.jpg | https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/a/b/ab1362905-1.jpg | Naheed Sukoon Nutrify Rocco Calcuim + Vitamin D3 Food Supplement Chewable Tablet, 30-Pack |
+| ors-sachets.jpg | https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/1/2/1271809-1.jpg | Naheed Osmolar O.R.S Banana Sachet |
+| cola-1-5-l.jpg | https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/5/4/5449000051981_h1n1jpg105jpg105.jpg | Naheed Coca Cola 1.5 Liters |
+| lemon-lime-drink-1-5-l.jpg | https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/p/a/pak5449000012203_h1n1jpg274jpg274.jpg | Naheed Sprite 1.5 Liters |
+| orange-drink-1-5-l.jpg | https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/5/4/5449000034113_h1n1jpg83jpg83.jpg | Naheed Fanta Orange 2.25 Liters |
+| cupcakes.jpg | https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/1/0/1093604-1.jpg | Naheed Bake Parlor Cup Cakes 6-Pack |
+| bakery-cookies.jpg | https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/1/2/1298720-1.jpg | Naheed Fresh St! Classic Chocolate Chip Cookie, 100g |
+| cotton-gauze.jpg | https://media.naheed.pk/catalog/product/cache/754dff3e738e3f57a8aa525bf976194b/1/0/1046670-1.jpg | Naheed White Lily Gauze Swab/Sponge Pad, 10cm x 10cm, 8Ply, 1x12 Gauze Swabs |
